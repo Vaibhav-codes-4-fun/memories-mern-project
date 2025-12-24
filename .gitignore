@@ -1,0 +1,24 @@
+# ===== ENV FILES =====
+.env
+.env.local
+.env.development
+.env.production
+server/.env
+client/.env
+
+# ===== NODE MODULES =====
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# ===== BUILD FILES =====
+dist/
+build/
+client/dist/
+server/dist/
+
+# ===== SYSTEM / IDE FILES =====
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
